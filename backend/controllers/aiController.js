@@ -1,7 +1,7 @@
 import axios from "axios";
 import RiskHistory from "../models/RiskHistory.js";
 
-const AI_BASE_URL = "http://127.0.0.1:8000"; // FastAPI backend
+const AI_BASE_URL = "https://fitnessai-2.onrender.com"; // FastAPI backend
 
 // Helper to forward request to AI backend
 const callAIBackend = async (endpoint, data) => {
