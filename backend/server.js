@@ -14,7 +14,10 @@ const port_no = process.env.PORT_NO || 5000;
 const app = express();
 
 app.use(express.json());
-app.use(cors());
+
+app.use(cors({
+  origin: "*"
+}));
 
 connect_db();
 
